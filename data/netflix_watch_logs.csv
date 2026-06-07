@@ -1,0 +1,501 @@
+user_id,movie_name,genre,country,device,watch_minutes,watch_date
+U264,Wednesday,Horror,India,Laptop,82,2026-06-08
+U136,Lucifer,Fantasy,India,Mobile,171,2026-06-14
+U109,Stranger Things,Sci-Fi,India,TV,79,2026-06-17
+U255,Stranger Things,Sci-Fi,UK,TV,159,2026-06-14
+U157,Ozark,Crime,UK,Laptop,21,2026-06-25
+U141,Lucifer,Fantasy,Brazil,Laptop,91,2026-06-05
+U156,You,Thriller,Germany,Mobile,43,2026-06-13
+U125,Squid Game,Thriller,Japan,Laptop,174,2026-06-09
+U112,Lucifer,Fantasy,Brazil,Mobile,116,2026-06-03
+U242,Narcos,Crime,Japan,Laptop,167,2026-06-07
+U281,Wednesday,Horror,India,TV,94,2026-06-03
+U160,The Crown,Drama,India,Tablet,91,2026-06-15
+U263,The Crown,Drama,Germany,TV,114,2026-06-12
+U154,Peaky Blinders,Drama,Germany,Mobile,175,2026-06-21
+U144,Black Mirror,Sci-Fi,Canada,TV,61,2026-06-15
+U198,Narcos,Crime,Canada,TV,103,2026-06-27
+U297,You,Thriller,India,TV,28,2026-06-26
+U181,The Witcher,Fantasy,Germany,Mobile,74,2026-06-30
+U246,1899,Sci-Fi,Canada,Laptop,74,2026-06-21
+U228,The Witcher,Fantasy,Canada,Tablet,56,2026-06-09
+U136,Dark,Sci-Fi,Canada,Laptop,169,2026-06-14
+U250,The Witcher,Fantasy,Germany,TV,55,2026-06-17
+U227,Wednesday,Horror,Japan,Mobile,48,2026-06-05
+U261,Money Heist,Crime,Japan,Tablet,172,2026-06-03
+U199,The Witcher,Fantasy,UK,Tablet,155,2026-06-09
+U242,The Crown,Drama,India,Mobile,157,2026-06-25
+U169,You,Thriller,Canada,Laptop,48,2026-06-10
+U212,Money Heist,Crime,Brazil,Mobile,87,2026-06-17
+U296,Money Heist,Crime,UK,Mobile,180,2026-06-10
+U264,Black Mirror,Sci-Fi,UK,TV,59,2026-06-12
+U296,Money Heist,Crime,UK,Mobile,173,2026-06-11
+U226,Stranger Things,Sci-Fi,India,Laptop,98,2026-06-08
+U115,Dark,Sci-Fi,UK,Mobile,41,2026-06-24
+U225,The Crown,Drama,India,TV,52,2026-06-22
+U222,Black Mirror,Sci-Fi,USA,Laptop,155,2026-06-28
+U256,The Witcher,Fantasy,USA,TV,99,2026-06-13
+U272,Peaky Blinders,Drama,Germany,Tablet,152,2026-06-15
+U131,Dark,Sci-Fi,USA,Mobile,106,2026-06-01
+U251,Black Mirror,Sci-Fi,USA,TV,21,2026-06-03
+U282,Peaky Blinders,Drama,India,TV,37,2026-06-29
+U109,The Crown,Drama,Germany,Mobile,151,2026-06-08
+U172,Peaky Blinders,Drama,Brazil,TV,158,2026-06-05
+U286,1899,Sci-Fi,UK,Tablet,82,2026-06-26
+U222,You,Thriller,Brazil,TV,44,2026-06-04
+U269,The Witcher,Fantasy,Germany,Tablet,125,2026-06-15
+U287,Stranger Things,Sci-Fi,Canada,Mobile,35,2026-06-13
+U287,Squid Game,Thriller,Japan,Mobile,83,2026-06-07
+U149,Black Mirror,Sci-Fi,Brazil,TV,128,2026-06-06
+U172,Ozark,Crime,USA,Mobile,133,2026-06-26
+U241,Wednesday,Horror,India,Mobile,43,2026-06-30
+U293,The Crown,Drama,USA,TV,124,2026-06-16
+U224,Dark,Sci-Fi,Japan,Tablet,35,2026-06-06
+U198,Stranger Things,Sci-Fi,Brazil,Laptop,136,2026-06-10
+U209,Lucifer,Fantasy,Canada,Tablet,59,2026-06-07
+U176,Dark,Sci-Fi,India,Mobile,100,2026-06-02
+U113,Breaking Bad,Crime,Brazil,TV,34,2026-06-17
+U121,The Crown,Drama,USA,Mobile,172,2026-06-03
+U273,The Crown,Drama,USA,Tablet,50,2026-06-29
+U246,Dark,Sci-Fi,UK,Mobile,178,2026-06-03
+U208,Peaky Blinders,Drama,UK,Laptop,86,2026-06-07
+U272,Lucifer,Fantasy,Germany,TV,87,2026-06-13
+U134,Peaky Blinders,Drama,Canada,Laptop,137,2026-06-11
+U293,1899,Sci-Fi,India,Mobile,137,2026-06-20
+U245,Wednesday,Horror,India,TV,149,2026-06-09
+U134,1899,Sci-Fi,Germany,Mobile,82,2026-06-12
+U173,Money Heist,Crime,Brazil,Laptop,176,2026-06-26
+U268,Black Mirror,Sci-Fi,India,Laptop,46,2026-06-29
+U135,Narcos,Crime,India,Mobile,161,2026-06-05
+U170,Narcos,Crime,UK,TV,107,2026-06-07
+U276,Peaky Blinders,Drama,Japan,Laptop,149,2026-06-16
+U165,1899,Sci-Fi,Japan,Mobile,43,2026-06-21
+U209,The Crown,Drama,Germany,Mobile,20,2026-06-11
+U298,Money Heist,Crime,Canada,Laptop,61,2026-06-24
+U214,Black Mirror,Sci-Fi,Canada,Tablet,163,2026-06-01
+U129,Wednesday,Horror,Canada,TV,159,2026-06-02
+U195,Breaking Bad,Crime,UK,TV,130,2026-06-05
+U111,Narcos,Crime,Germany,Mobile,111,2026-06-07
+U275,Dark,Sci-Fi,Canada,Mobile,110,2026-06-25
+U244,1899,Sci-Fi,Japan,Tablet,178,2026-06-24
+U140,1899,Sci-Fi,USA,TV,65,2026-06-29
+U206,Stranger Things,Sci-Fi,USA,Laptop,125,2026-06-26
+U272,The Crown,Drama,Canada,TV,88,2026-06-06
+U280,Wednesday,Horror,Brazil,Mobile,140,2026-06-08
+U152,The Crown,Drama,Brazil,Laptop,98,2026-06-27
+U159,Dark,Sci-Fi,India,TV,122,2026-06-11
+U172,The Crown,Drama,India,Laptop,109,2026-06-21
+U231,The Witcher,Fantasy,Canada,Laptop,27,2026-06-04
+U167,Money Heist,Crime,UK,Laptop,29,2026-06-04
+U253,The Witcher,Fantasy,Germany,Laptop,131,2026-06-20
+U231,Wednesday,Horror,Brazil,TV,85,2026-06-02
+U282,The Witcher,Fantasy,India,TV,113,2026-06-14
+U118,Peaky Blinders,Drama,Germany,Laptop,51,2026-06-24
+U177,Black Mirror,Sci-Fi,Germany,Tablet,103,2026-06-13
+U279,Narcos,Crime,UK,TV,69,2026-06-14
+U271,The Witcher,Fantasy,Canada,TV,177,2026-06-19
+U178,The Witcher,Fantasy,UK,Mobile,97,2026-06-10
+U154,The Witcher,Fantasy,Japan,Laptop,139,2026-06-15
+U214,Peaky Blinders,Drama,USA,Tablet,63,2026-06-22
+U122,Narcos,Crime,UK,Laptop,43,2026-06-27
+U293,Dark,Sci-Fi,Canada,Laptop,77,2026-06-26
+U151,Money Heist,Crime,India,Mobile,82,2026-06-16
+U257,The Crown,Drama,Japan,Mobile,136,2026-06-14
+U262,Breaking Bad,Crime,USA,Tablet,146,2026-06-13
+U163,Money Heist,Crime,Canada,Mobile,47,2026-06-25
+U209,Dark,Sci-Fi,USA,Tablet,32,2026-06-18
+U164,1899,Sci-Fi,Japan,Mobile,136,2026-06-05
+U219,Peaky Blinders,Drama,UK,Laptop,133,2026-06-20
+U285,1899,Sci-Fi,UK,Tablet,160,2026-06-15
+U141,Lucifer,Fantasy,Japan,Tablet,135,2026-06-09
+U293,Dark,Sci-Fi,Japan,Laptop,153,2026-06-16
+U261,Dark,Sci-Fi,Germany,Tablet,39,2026-06-23
+U174,Dark,Sci-Fi,Germany,Laptop,101,2026-06-29
+U239,Wednesday,Horror,USA,TV,79,2026-06-13
+U278,Money Heist,Crime,Canada,TV,36,2026-06-14
+U205,Squid Game,Thriller,UK,Tablet,126,2026-06-02
+U153,The Crown,Drama,Brazil,Tablet,169,2026-06-23
+U106,The Crown,Drama,Japan,Tablet,142,2026-06-01
+U191,Narcos,Crime,Japan,Tablet,127,2026-06-18
+U292,Lucifer,Fantasy,UK,TV,144,2026-06-08
+U170,The Witcher,Fantasy,Brazil,Mobile,119,2026-06-11
+U272,Peaky Blinders,Drama,Japan,Tablet,62,2026-06-27
+U220,1899,Sci-Fi,USA,Mobile,120,2026-06-19
+U245,Peaky Blinders,Drama,India,Mobile,129,2026-06-05
+U219,Money Heist,Crime,India,Laptop,117,2026-06-11
+U155,Ozark,Crime,Germany,Laptop,117,2026-06-09
+U293,The Crown,Drama,Brazil,Laptop,40,2026-06-16
+U105,Lucifer,Fantasy,UK,Mobile,109,2026-06-08
+U267,Wednesday,Horror,Japan,Mobile,27,2026-06-08
+U152,The Crown,Drama,India,TV,81,2026-06-05
+U222,Peaky Blinders,Drama,India,TV,139,2026-06-23
+U166,You,Thriller,Germany,TV,175,2026-06-20
+U292,Lucifer,Fantasy,India,TV,99,2026-06-04
+U249,Stranger Things,Sci-Fi,Germany,Tablet,121,2026-06-23
+U151,Wednesday,Horror,UK,TV,46,2026-06-23
+U298,Narcos,Crime,Japan,Mobile,164,2026-06-26
+U111,Squid Game,Thriller,UK,Tablet,114,2026-06-03
+U230,Peaky Blinders,Drama,Germany,Mobile,127,2026-06-27
+U226,Wednesday,Horror,Brazil,Laptop,137,2026-06-23
+U140,The Witcher,Fantasy,USA,Laptop,177,2026-06-26
+U238,You,Thriller,Brazil,Tablet,131,2026-06-27
+U288,Breaking Bad,Crime,Germany,Laptop,82,2026-06-27
+U123,Narcos,Crime,Brazil,TV,138,2026-06-19
+U257,Peaky Blinders,Drama,Brazil,Laptop,27,2026-06-16
+U184,Money Heist,Crime,Brazil,TV,110,2026-06-26
+U167,Squid Game,Thriller,Germany,Laptop,162,2026-06-01
+U233,Dark,Sci-Fi,India,TV,124,2026-06-16
+U243,You,Thriller,USA,Tablet,145,2026-06-15
+U105,Wednesday,Horror,Germany,TV,123,2026-06-23
+U163,Narcos,Crime,Canada,Laptop,141,2026-06-18
+U236,Squid Game,Thriller,Brazil,Laptop,110,2026-06-23
+U217,Narcos,Crime,Germany,Laptop,79,2026-06-04
+U285,Dark,Sci-Fi,Germany,Mobile,157,2026-06-25
+U277,Money Heist,Crime,USA,TV,143,2026-06-09
+U286,Breaking Bad,Crime,Japan,Laptop,45,2026-06-27
+U150,Narcos,Crime,USA,Laptop,65,2026-06-10
+U104,Lucifer,Fantasy,UK,TV,90,2026-06-02
+U114,Black Mirror,Sci-Fi,Germany,TV,145,2026-06-04
+U104,Breaking Bad,Crime,Germany,Tablet,142,2026-06-15
+U188,Money Heist,Crime,India,Laptop,142,2026-06-04
+U117,The Witcher,Fantasy,Brazil,Mobile,167,2026-06-21
+U276,Stranger Things,Sci-Fi,USA,TV,164,2026-06-10
+U122,Dark,Sci-Fi,India,Tablet,175,2026-06-20
+U259,Dark,Sci-Fi,Japan,Tablet,135,2026-06-30
+U214,Narcos,Crime,Japan,Tablet,98,2026-06-19
+U259,Stranger Things,Sci-Fi,UK,Mobile,73,2026-06-21
+U155,Narcos,Crime,Canada,Mobile,60,2026-06-08
+U145,Black Mirror,Sci-Fi,India,TV,20,2026-06-14
+U216,Lucifer,Fantasy,UK,Tablet,94,2026-06-02
+U160,Narcos,Crime,Canada,Laptop,136,2026-06-03
+U276,Dark,Sci-Fi,Germany,TV,128,2026-06-04
+U240,Dark,Sci-Fi,Canada,TV,88,2026-06-27
+U137,Wednesday,Horror,India,TV,98,2026-06-20
+U292,The Crown,Drama,UK,Laptop,132,2026-06-04
+U220,Lucifer,Fantasy,Germany,Tablet,89,2026-06-17
+U239,Ozark,Crime,Brazil,Mobile,173,2026-06-02
+U211,Lucifer,Fantasy,Germany,Laptop,26,2026-06-03
+U159,Peaky Blinders,Drama,Japan,Mobile,88,2026-06-19
+U111,You,Thriller,Japan,TV,140,2026-06-17
+U267,Ozark,Crime,Germany,TV,169,2026-06-14
+U263,The Crown,Drama,Brazil,Mobile,140,2026-06-12
+U205,Squid Game,Thriller,Germany,Mobile,61,2026-06-11
+U206,Lucifer,Fantasy,Brazil,Laptop,122,2026-06-27
+U295,Black Mirror,Sci-Fi,India,Tablet,42,2026-06-11
+U165,Squid Game,Thriller,India,Tablet,151,2026-06-27
+U101,Peaky Blinders,Drama,Japan,Tablet,125,2026-06-02
+U149,Black Mirror,Sci-Fi,Germany,Tablet,180,2026-06-15
+U295,Stranger Things,Sci-Fi,USA,Laptop,160,2026-06-05
+U174,Ozark,Crime,Canada,Tablet,51,2026-06-01
+U262,Breaking Bad,Crime,Japan,TV,60,2026-06-10
+U242,Stranger Things,Sci-Fi,UK,Tablet,43,2026-06-08
+U130,Ozark,Crime,India,TV,147,2026-06-30
+U284,Narcos,Crime,UK,Laptop,126,2026-06-27
+U224,Ozark,Crime,USA,Tablet,161,2026-06-05
+U199,Dark,Sci-Fi,UK,TV,37,2026-06-09
+U298,You,Thriller,Japan,Tablet,107,2026-06-30
+U230,Narcos,Crime,Japan,Mobile,92,2026-06-24
+U177,The Crown,Drama,UK,Tablet,58,2026-06-15
+U238,Ozark,Crime,Germany,Laptop,161,2026-06-25
+U240,The Witcher,Fantasy,Brazil,Laptop,68,2026-06-23
+U162,Breaking Bad,Crime,Brazil,TV,125,2026-06-02
+U182,Lucifer,Fantasy,Brazil,Tablet,118,2026-06-22
+U267,Money Heist,Crime,Brazil,Mobile,52,2026-06-17
+U252,Squid Game,Thriller,Japan,Mobile,132,2026-06-04
+U235,1899,Sci-Fi,Brazil,Mobile,56,2026-06-14
+U268,Money Heist,Crime,India,Tablet,87,2026-06-11
+U260,Lucifer,Fantasy,Brazil,Mobile,104,2026-06-28
+U273,The Crown,Drama,UK,Tablet,101,2026-06-21
+U284,1899,Sci-Fi,Japan,Tablet,158,2026-06-02
+U259,Wednesday,Horror,USA,Laptop,78,2026-06-24
+U124,The Witcher,Fantasy,India,Mobile,133,2026-06-06
+U278,Narcos,Crime,India,Mobile,103,2026-06-26
+U115,Narcos,Crime,Germany,Laptop,130,2026-06-05
+U163,Black Mirror,Sci-Fi,Brazil,TV,63,2026-06-06
+U121,Breaking Bad,Crime,Japan,Tablet,178,2026-06-22
+U162,Ozark,Crime,UK,TV,79,2026-06-15
+U264,Narcos,Crime,Brazil,Laptop,22,2026-06-29
+U220,1899,Sci-Fi,Germany,TV,38,2026-06-15
+U189,Breaking Bad,Crime,Germany,Tablet,84,2026-06-15
+U178,Dark,Sci-Fi,Brazil,Tablet,47,2026-06-08
+U198,Breaking Bad,Crime,Germany,Laptop,95,2026-06-01
+U269,The Witcher,Fantasy,Germany,Mobile,164,2026-06-28
+U276,You,Thriller,Canada,Mobile,175,2026-06-24
+U228,The Crown,Drama,Germany,TV,175,2026-06-26
+U191,Dark,Sci-Fi,Canada,TV,178,2026-06-09
+U274,You,Thriller,Canada,TV,180,2026-06-04
+U261,Peaky Blinders,Drama,India,Laptop,132,2026-06-02
+U249,Squid Game,Thriller,Canada,TV,43,2026-06-30
+U176,Squid Game,Thriller,Canada,Tablet,64,2026-06-07
+U134,You,Thriller,UK,Laptop,155,2026-06-17
+U170,The Crown,Drama,USA,Laptop,143,2026-06-26
+U176,Lucifer,Fantasy,Japan,Laptop,49,2026-06-15
+U120,Money Heist,Crime,Japan,TV,121,2026-06-28
+U243,Squid Game,Thriller,India,Tablet,23,2026-06-09
+U238,Wednesday,Horror,Brazil,Laptop,87,2026-06-19
+U198,The Crown,Drama,Canada,Laptop,47,2026-06-22
+U160,Ozark,Crime,India,Laptop,176,2026-06-08
+U266,Wednesday,Horror,Canada,Tablet,97,2026-06-21
+U205,Wednesday,Horror,USA,Mobile,29,2026-06-10
+U227,Wednesday,Horror,India,TV,157,2026-06-05
+U200,Ozark,Crime,Germany,Tablet,170,2026-06-24
+U287,Money Heist,Crime,Brazil,Mobile,145,2026-06-20
+U205,Narcos,Crime,India,Laptop,75,2026-06-15
+U214,Dark,Sci-Fi,Japan,Laptop,45,2026-06-22
+U195,Black Mirror,Sci-Fi,Canada,Laptop,35,2026-06-13
+U171,Dark,Sci-Fi,India,Tablet,43,2026-06-22
+U155,Peaky Blinders,Drama,Canada,Mobile,32,2026-06-26
+U186,Dark,Sci-Fi,USA,TV,37,2026-06-27
+U296,Black Mirror,Sci-Fi,USA,TV,79,2026-06-11
+U299,Money Heist,Crime,Japan,Mobile,90,2026-06-28
+U138,Money Heist,Crime,UK,Laptop,64,2026-06-04
+U270,The Crown,Drama,India,TV,23,2026-06-12
+U161,Breaking Bad,Crime,Germany,Mobile,64,2026-06-09
+U114,Money Heist,Crime,Canada,Tablet,154,2026-06-04
+U291,Wednesday,Horror,Brazil,Tablet,112,2026-06-17
+U252,Wednesday,Horror,Brazil,TV,177,2026-06-02
+U287,You,Thriller,Japan,Laptop,137,2026-06-21
+U108,Stranger Things,Sci-Fi,Brazil,Tablet,129,2026-06-22
+U128,Ozark,Crime,Canada,Tablet,38,2026-06-29
+U121,Squid Game,Thriller,UK,TV,36,2026-06-05
+U171,Breaking Bad,Crime,Canada,Laptop,117,2026-06-20
+U236,Narcos,Crime,Brazil,Tablet,45,2026-06-26
+U280,Wednesday,Horror,Japan,TV,130,2026-06-15
+U159,The Witcher,Fantasy,Germany,Tablet,122,2026-06-14
+U287,Wednesday,Horror,Germany,Tablet,100,2026-06-22
+U166,Squid Game,Thriller,USA,Tablet,37,2026-06-03
+U122,Wednesday,Horror,Brazil,Mobile,115,2026-06-26
+U134,Black Mirror,Sci-Fi,India,Laptop,51,2026-06-14
+U191,The Crown,Drama,Canada,Tablet,33,2026-06-10
+U254,Narcos,Crime,Germany,Mobile,167,2026-06-17
+U155,Money Heist,Crime,Canada,Tablet,77,2026-06-28
+U128,Squid Game,Thriller,Japan,Laptop,49,2026-06-25
+U172,Breaking Bad,Crime,USA,Tablet,163,2026-06-25
+U260,Breaking Bad,Crime,Canada,Mobile,175,2026-06-30
+U269,The Crown,Drama,Canada,Laptop,27,2026-06-06
+U170,Lucifer,Fantasy,Japan,Laptop,106,2026-06-12
+U102,Money Heist,Crime,Japan,TV,164,2026-06-22
+U203,Wednesday,Horror,USA,Mobile,43,2026-06-24
+U236,Dark,Sci-Fi,Brazil,Tablet,136,2026-06-11
+U141,Squid Game,Thriller,Germany,Laptop,165,2026-06-20
+U122,1899,Sci-Fi,India,TV,60,2026-06-25
+U259,Stranger Things,Sci-Fi,Canada,Mobile,89,2026-06-15
+U270,The Witcher,Fantasy,Brazil,Tablet,126,2026-06-09
+U156,You,Thriller,UK,Mobile,108,2026-06-14
+U129,Narcos,Crime,Canada,Tablet,154,2026-06-22
+U179,Stranger Things,Sci-Fi,USA,Tablet,173,2026-06-02
+U102,Dark,Sci-Fi,Germany,TV,55,2026-06-25
+U166,Narcos,Crime,Germany,Mobile,21,2026-06-16
+U292,The Witcher,Fantasy,USA,TV,117,2026-06-18
+U281,Dark,Sci-Fi,UK,Laptop,38,2026-06-13
+U290,Stranger Things,Sci-Fi,Brazil,Mobile,137,2026-06-30
+U120,The Crown,Drama,Germany,Tablet,166,2026-06-13
+U282,Peaky Blinders,Drama,Brazil,Laptop,49,2026-06-13
+U106,Squid Game,Thriller,USA,Tablet,112,2026-06-03
+U212,The Crown,Drama,India,TV,131,2026-06-19
+U203,Black Mirror,Sci-Fi,India,Tablet,99,2026-06-24
+U187,Dark,Sci-Fi,Germany,TV,39,2026-06-17
+U263,Wednesday,Horror,UK,TV,109,2026-06-12
+U287,The Crown,Drama,Canada,TV,80,2026-06-04
+U138,Narcos,Crime,USA,TV,174,2026-06-05
+U295,You,Thriller,Canada,Mobile,65,2026-06-25
+U261,Ozark,Crime,Brazil,Tablet,164,2026-06-21
+U263,Breaking Bad,Crime,Germany,Laptop,58,2026-06-15
+U118,Ozark,Crime,Brazil,Laptop,90,2026-06-19
+U115,Squid Game,Thriller,UK,Mobile,99,2026-06-15
+U216,Stranger Things,Sci-Fi,India,Laptop,93,2026-06-03
+U266,The Crown,Drama,Japan,Mobile,177,2026-06-20
+U230,The Witcher,Fantasy,Brazil,Mobile,135,2026-06-30
+U247,Peaky Blinders,Drama,USA,Laptop,174,2026-06-16
+U229,Money Heist,Crime,India,Tablet,46,2026-06-26
+U188,Lucifer,Fantasy,India,TV,30,2026-06-08
+U282,Ozark,Crime,Brazil,TV,113,2026-06-12
+U173,The Witcher,Fantasy,Brazil,Laptop,173,2026-06-02
+U262,Peaky Blinders,Drama,Germany,Mobile,104,2026-06-04
+U243,Peaky Blinders,Drama,Brazil,Laptop,84,2026-06-24
+U269,1899,Sci-Fi,UK,TV,105,2026-06-03
+U250,Peaky Blinders,Drama,USA,Laptop,99,2026-06-21
+U279,Peaky Blinders,Drama,Brazil,TV,172,2026-06-23
+U122,Narcos,Crime,UK,Tablet,104,2026-06-27
+U133,Peaky Blinders,Drama,Canada,Mobile,128,2026-06-17
+U193,Stranger Things,Sci-Fi,Germany,Laptop,66,2026-06-07
+U188,You,Thriller,Brazil,TV,77,2026-06-05
+U140,Wednesday,Horror,Germany,Mobile,149,2026-06-25
+U239,The Crown,Drama,Canada,Mobile,106,2026-06-29
+U297,Breaking Bad,Crime,USA,Tablet,59,2026-06-06
+U147,The Crown,Drama,Canada,TV,132,2026-06-02
+U206,Squid Game,Thriller,Canada,TV,133,2026-06-20
+U173,You,Thriller,Canada,Tablet,79,2026-06-18
+U162,Narcos,Crime,Japan,Tablet,69,2026-06-12
+U274,Breaking Bad,Crime,Brazil,Tablet,92,2026-06-25
+U198,Black Mirror,Sci-Fi,UK,Tablet,61,2026-06-27
+U152,You,Thriller,UK,TV,84,2026-06-02
+U265,Ozark,Crime,Japan,Laptop,161,2026-06-30
+U127,Lucifer,Fantasy,Japan,Mobile,92,2026-06-03
+U296,Money Heist,Crime,Germany,Tablet,151,2026-06-05
+U212,Wednesday,Horror,USA,Tablet,109,2026-06-30
+U107,The Witcher,Fantasy,India,Tablet,148,2026-06-12
+U161,The Witcher,Fantasy,India,Laptop,77,2026-06-01
+U182,1899,Sci-Fi,India,Laptop,57,2026-06-05
+U110,Narcos,Crime,Japan,Tablet,55,2026-06-25
+U281,Ozark,Crime,Brazil,Mobile,40,2026-06-01
+U166,Dark,Sci-Fi,Japan,TV,160,2026-06-24
+U256,Black Mirror,Sci-Fi,Brazil,Mobile,93,2026-06-08
+U178,Wednesday,Horror,India,TV,127,2026-06-21
+U260,Ozark,Crime,India,Mobile,147,2026-06-20
+U238,Stranger Things,Sci-Fi,Canada,TV,56,2026-06-10
+U210,Stranger Things,Sci-Fi,UK,Laptop,81,2026-06-19
+U207,Money Heist,Crime,Canada,Mobile,154,2026-06-12
+U118,Black Mirror,Sci-Fi,UK,Mobile,119,2026-06-28
+U221,Stranger Things,Sci-Fi,Canada,Tablet,115,2026-06-09
+U292,Stranger Things,Sci-Fi,Germany,Mobile,108,2026-06-08
+U288,Peaky Blinders,Drama,Canada,Mobile,168,2026-06-24
+U294,Squid Game,Thriller,USA,Mobile,110,2026-06-18
+U187,The Crown,Drama,Canada,TV,138,2026-06-23
+U223,Peaky Blinders,Drama,USA,TV,36,2026-06-23
+U299,Ozark,Crime,India,Laptop,71,2026-06-02
+U152,1899,Sci-Fi,India,Laptop,99,2026-06-17
+U202,The Crown,Drama,UK,Tablet,84,2026-06-02
+U293,Peaky Blinders,Drama,USA,Laptop,111,2026-06-28
+U300,Stranger Things,Sci-Fi,Japan,Laptop,89,2026-06-04
+U195,The Witcher,Fantasy,Brazil,Tablet,118,2026-06-11
+U148,Ozark,Crime,Canada,Tablet,114,2026-06-30
+U233,Narcos,Crime,Japan,Mobile,128,2026-06-03
+U211,Breaking Bad,Crime,Japan,TV,159,2026-06-10
+U183,Wednesday,Horror,India,Laptop,95,2026-06-10
+U215,Breaking Bad,Crime,Canada,Tablet,62,2026-06-23
+U214,Squid Game,Thriller,Brazil,Mobile,110,2026-06-20
+U212,Narcos,Crime,Canada,Mobile,39,2026-06-22
+U264,The Witcher,Fantasy,Germany,TV,27,2026-06-05
+U256,Peaky Blinders,Drama,Japan,Tablet,28,2026-06-05
+U118,Dark,Sci-Fi,Japan,Laptop,112,2026-06-13
+U246,Stranger Things,Sci-Fi,UK,TV,135,2026-06-12
+U196,Ozark,Crime,Japan,Mobile,166,2026-06-05
+U236,Squid Game,Thriller,Brazil,Laptop,91,2026-06-08
+U130,Stranger Things,Sci-Fi,Canada,TV,147,2026-06-17
+U200,1899,Sci-Fi,UK,Mobile,87,2026-06-25
+U167,Lucifer,Fantasy,Brazil,TV,176,2026-06-10
+U278,1899,Sci-Fi,Brazil,TV,51,2026-06-05
+U119,Ozark,Crime,USA,Tablet,42,2026-06-26
+U275,The Crown,Drama,Germany,Laptop,36,2026-06-18
+U239,Narcos,Crime,Germany,TV,64,2026-06-26
+U193,Black Mirror,Sci-Fi,USA,Mobile,71,2026-06-26
+U136,Dark,Sci-Fi,Japan,Tablet,26,2026-06-12
+U242,Breaking Bad,Crime,Germany,Tablet,161,2026-06-05
+U257,1899,Sci-Fi,India,Mobile,99,2026-06-13
+U284,Lucifer,Fantasy,Brazil,Tablet,124,2026-06-27
+U248,Wednesday,Horror,USA,Laptop,38,2026-06-15
+U220,Peaky Blinders,Drama,UK,Laptop,52,2026-06-29
+U300,Black Mirror,Sci-Fi,Canada,TV,53,2026-06-14
+U229,1899,Sci-Fi,Japan,Mobile,51,2026-06-17
+U140,Narcos,Crime,USA,TV,102,2026-06-30
+U282,Dark,Sci-Fi,Germany,Laptop,40,2026-06-09
+U151,Peaky Blinders,Drama,UK,Laptop,52,2026-06-21
+U178,Breaking Bad,Crime,UK,Mobile,148,2026-06-21
+U144,Breaking Bad,Crime,UK,TV,63,2026-06-22
+U260,Lucifer,Fantasy,UK,Laptop,164,2026-06-02
+U108,Wednesday,Horror,India,Laptop,73,2026-06-25
+U247,The Witcher,Fantasy,UK,Mobile,147,2026-06-29
+U261,Black Mirror,Sci-Fi,Germany,Laptop,143,2026-06-08
+U276,The Witcher,Fantasy,Germany,Tablet,38,2026-06-23
+U116,Money Heist,Crime,Brazil,Tablet,143,2026-06-15
+U153,Squid Game,Thriller,UK,TV,100,2026-06-28
+U284,Squid Game,Thriller,Canada,Laptop,122,2026-06-05
+U295,Squid Game,Thriller,UK,Mobile,101,2026-06-08
+U220,Wednesday,Horror,Germany,Tablet,83,2026-06-05
+U125,Stranger Things,Sci-Fi,Germany,Tablet,177,2026-06-14
+U164,The Crown,Drama,USA,Laptop,167,2026-06-24
+U181,Dark,Sci-Fi,Japan,TV,147,2026-06-17
+U220,Ozark,Crime,Germany,Tablet,25,2026-06-03
+U201,Black Mirror,Sci-Fi,Brazil,TV,75,2026-06-19
+U191,Stranger Things,Sci-Fi,India,Laptop,146,2026-06-20
+U268,Peaky Blinders,Drama,Brazil,Laptop,157,2026-06-01
+U128,The Witcher,Fantasy,USA,Laptop,113,2026-06-25
+U204,Squid Game,Thriller,India,Tablet,33,2026-06-19
+U244,Dark,Sci-Fi,Germany,Laptop,38,2026-06-13
+U230,Ozark,Crime,Japan,Laptop,179,2026-06-22
+U257,Wednesday,Horror,USA,Mobile,120,2026-06-12
+U187,Black Mirror,Sci-Fi,Germany,TV,70,2026-06-20
+U231,The Witcher,Fantasy,UK,Mobile,31,2026-06-02
+U136,Lucifer,Fantasy,Germany,Tablet,152,2026-06-15
+U139,Breaking Bad,Crime,UK,TV,103,2026-06-30
+U257,Squid Game,Thriller,USA,Tablet,177,2026-06-24
+U177,Breaking Bad,Crime,Germany,Tablet,164,2026-06-10
+U222,The Crown,Drama,India,Laptop,104,2026-06-22
+U129,The Witcher,Fantasy,UK,Laptop,26,2026-06-20
+U222,Narcos,Crime,Canada,TV,33,2026-06-19
+U223,Money Heist,Crime,UK,Tablet,57,2026-06-27
+U275,Dark,Sci-Fi,India,Mobile,68,2026-06-01
+U213,Squid Game,Thriller,Brazil,TV,125,2026-06-23
+U153,The Witcher,Fantasy,UK,Tablet,35,2026-06-23
+U136,Black Mirror,Sci-Fi,USA,Laptop,142,2026-06-17
+U197,Squid Game,Thriller,USA,Tablet,156,2026-06-11
+U240,Squid Game,Thriller,Canada,Laptop,176,2026-06-16
+U150,Dark,Sci-Fi,Germany,Laptop,77,2026-06-10
+U298,Narcos,Crime,Canada,TV,145,2026-06-11
+U223,Squid Game,Thriller,UK,Laptop,93,2026-06-04
+U247,Peaky Blinders,Drama,UK,Tablet,121,2026-06-27
+U189,You,Thriller,Japan,TV,94,2026-06-02
+U174,Lucifer,Fantasy,India,Laptop,133,2026-06-21
+U166,Lucifer,Fantasy,Brazil,TV,71,2026-06-27
+U238,Narcos,Crime,UK,Laptop,55,2026-06-04
+U258,Lucifer,Fantasy,UK,TV,82,2026-06-02
+U272,1899,Sci-Fi,UK,TV,79,2026-06-02
+U126,The Witcher,Fantasy,Germany,Tablet,45,2026-06-22
+U298,Money Heist,Crime,India,TV,124,2026-06-21
+U222,Ozark,Crime,Canada,TV,93,2026-06-11
+U174,Peaky Blinders,Drama,India,Mobile,166,2026-06-08
+U237,Lucifer,Fantasy,Canada,Mobile,64,2026-06-14
+U146,1899,Sci-Fi,India,Tablet,146,2026-06-06
+U292,The Crown,Drama,Germany,Mobile,22,2026-06-10
+U246,Breaking Bad,Crime,India,Laptop,92,2026-06-15
+U265,Black Mirror,Sci-Fi,UK,Tablet,54,2026-06-28
+U230,Ozark,Crime,Germany,TV,48,2026-06-11
+U142,Lucifer,Fantasy,Brazil,Laptop,67,2026-06-01
+U289,Squid Game,Thriller,Japan,Laptop,165,2026-06-22
+U294,Dark,Sci-Fi,USA,Tablet,129,2026-06-17
+U184,Wednesday,Horror,Brazil,Mobile,67,2026-06-05
+U223,Squid Game,Thriller,USA,Mobile,86,2026-06-13
+U161,Ozark,Crime,Japan,Laptop,104,2026-06-10
+U250,Lucifer,Fantasy,UK,Mobile,86,2026-06-21
+U193,Lucifer,Fantasy,USA,Mobile,50,2026-06-15
+U179,Money Heist,Crime,Brazil,Laptop,50,2026-06-21
+U176,Squid Game,Thriller,UK,TV,76,2026-06-05
+U223,Money Heist,Crime,Brazil,Laptop,126,2026-06-23
+U241,1899,Sci-Fi,Brazil,TV,83,2026-06-22
+U294,Breaking Bad,Crime,Japan,Mobile,154,2026-06-15
+U236,Lucifer,Fantasy,Germany,Mobile,164,2026-06-04
+U116,The Crown,Drama,UK,TV,166,2026-06-18
+U139,Money Heist,Crime,Germany,Tablet,49,2026-06-22
+U153,Lucifer,Fantasy,UK,Tablet,43,2026-06-29
+U231,Ozark,Crime,Japan,Mobile,136,2026-06-05
+U232,The Witcher,Fantasy,Brazil,Mobile,163,2026-06-15
+U273,You,Thriller,Germany,Mobile,121,2026-06-09
+U101,Lucifer,Fantasy,USA,Mobile,31,2026-06-14
+U189,Lucifer,Fantasy,India,Mobile,37,2026-06-30
+U221,Stranger Things,Sci-Fi,Germany,Tablet,66,2026-06-25
+U135,You,Thriller,Canada,Tablet,115,2026-06-29
+U198,Ozark,Crime,Japan,Tablet,116,2026-06-03
+U275,Peaky Blinders,Drama,Japan,TV,109,2026-06-04
+U146,Black Mirror,Sci-Fi,Brazil,TV,77,2026-06-27
+U101,You,Thriller,India,Laptop,138,2026-06-22
+U285,Black Mirror,Sci-Fi,Brazil,Tablet,78,2026-06-08
+U218,Squid Game,Thriller,USA,Laptop,68,2026-06-30
+U286,You,Thriller,India,Mobile,127,2026-06-20
+U297,1899,Sci-Fi,India,TV,72,2026-06-03
+U126,Breaking Bad,Crime,India,Tablet,173,2026-06-22
+U281,The Crown,Drama,India,TV,31,2026-06-13
+U213,Dark,Sci-Fi,UK,TV,34,2026-06-05
+U229,Narcos,Crime,USA,Laptop,167,2026-06-20
+U298,Peaky Blinders,Drama,Japan,Laptop,80,2026-06-10
+U137,Peaky Blinders,Drama,UK,TV,125,2026-06-10
+U171,Stranger Things,Sci-Fi,UK,TV,180,2026-06-22
+U210,Black Mirror,Sci-Fi,Brazil,Mobile,108,2026-06-21
+U272,The Witcher,Fantasy,Japan,Laptop,126,2026-06-14
+U139,Narcos,Crime,Brazil,TV,157,2026-06-16
+U162,The Crown,Drama,USA,Laptop,56,2026-06-26
+U219,1899,Sci-Fi,India,Tablet,126,2026-06-18
+U236,Money Heist,Crime,Brazil,TV,85,2026-06-07
+U185,Peaky Blinders,Drama,India,Tablet,114,2026-06-03
+U238,Lucifer,Fantasy,Japan,TV,33,2026-06-09
+U197,Peaky Blinders,Drama,UK,Mobile,38,2026-06-07

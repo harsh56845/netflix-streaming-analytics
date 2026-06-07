@@ -1,0 +1,26 @@
+resources:
+  jobs:
+    netflix_pipeline_job:
+      name: netflix_pipeline_job
+
+      tasks:
+        - task_key: bronze
+
+          notebook_task:
+            notebook_path: ../notebooks/bronze_ingestion.ipynb
+
+        - task_key: silver
+
+          depends_on:
+            - task_key: bronze
+
+          notebook_task:
+            notebook_path: ../notebooks/silver_transformation.ipynb
+
+        - task_key: gold
+
+          depends_on:
+            - task_key: silver
+
+          notebook_task:
+            notebook_path: ../notebooks/gold_kpi.ipynb
